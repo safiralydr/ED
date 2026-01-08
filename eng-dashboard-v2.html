@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head id="Head1">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engineering Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../includes/bootstrap-5.0.2-dist/css/bootstrap.css" />
+
+    <!-- chart js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+
+    <!-- eng-dashboard css -->
+    <link rel="stylesheet" href="../imes/css/eng-dashboard-v2.css">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<body id="engineering-dashboard">
+    <div class="container-fluid">
+
+        <!-- header -->
+        <div class="row">
+            <div class="col-sm-8">
+                <span class="text-color-white title-header">ENGINEERING</span>
+                <span class="text-color-orange title-header">DASHBOARD</span>
+            </div>
+            <div class="col-sm-4 ">
+                <!-- Date time  -->
+                <div class="ip-block" style="text-align: right;">
+
+                    <i class="fas fa-calendar-alt" style="display: inline; vertical-align: middle; font-size: 1.2rem;"></i>
+                    <h4 class="datetime" id="date">10/10/2024</h4>
+
+                    <i class="fas fa-clock" style="margin-left: 10px; display: inline; vertical-align: middle; font-size: 1.2rem;"></i>
+                    <h4 class="datetime" id="timer">10/10/2024</h4>
+
+                </div>
+
+                <!-- IP -->
+                <div class="ip-block" style="margin-top: 0px; text-align: right;">
+                    <i class="fa-solid fa-laptop" style="display: inline; vertical-align: middle; font-size: 1.2rem;"></i>
+                    <h4 class="ip_local" id="ip_local">123.123.123.123</h4>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- first row -->
+        <div class="row">
+            <div class="col-sm-8">
+                <div class="row">
+                    <!-- BOPP-1 -->
+                    <div class="col-sm-3 margin-bottom" id="BOPP1">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT OPP1</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <!-- <span class="badge bg-red">DISCONNECTED</span> -->
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- second row content -->
+                                    <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BOPP-2 -->
+                    <div class="col-sm-3 margin-bottom" id="BOPP2">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT OPP2</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                     <!-- second row content -->
+                                     <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BOPP-3 -->
+                    <div class="col-sm-3 margin-bottom" id="BOPP3">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT OPP3</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                     <!-- second row content -->
+                                     <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="overlay">
+                                    <span class="overlay-text">Under Constructions</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- BOPET -->
+                    <div class="col-sm-3 margin-bottom" id="BOPET">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT PET</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                     <!-- second row content -->
+                                     <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-4">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="row">
+                            <div class="col-sm-12">
+
+                                <div class="card no-border position-relative card-dark">
+                                    <div class="card-body  d-flex justify-content-start">
+                                        <span class="text-cmms text-color-primary">CMMS</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+
+                            <!-- WORK ORDER -->
+                            <div class="col-sm-3">
+                                <div class="row">
+
+                                    <div class="col-sm-12">
+                                        <div class="card no-border position-relative card-dark pt-1 pb-3">
+                                            <div class="card-body">
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-text">Work Order</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p id="cmms-wo" class="mb-0 work-order-value-text counter">0</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-date-text">September 2024</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Finish WO -->
+                            <div class="col-sm-3">
+                                <div class="row">
+
+                                    <div class="col-sm-12">
+                                        <div class="card no-border position-relative card-dark pt-1 pb-3">
+                                            <div class="card-body">
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-text">Finish WO</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p id="cmms-finish" class="mb-0 work-order-value-text counter">0
+                                                        </p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-date-text">September 2024</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CHECKLIST NS-->
+                            <div class="col-sm-3">
+                                <div class="row">
+
+                                    <div class="col-sm-12">
+                                        <div class="card no-border position-relative card-dark pt-1 pb-3">
+                                            <div class="card-body">
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-text">Total Checklist NS</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p id="cmms-ck-ns" class="mb-0 work-order-value-text counter">0
+                                                        </p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-date-text">September 2024</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CHECKLIST -->
+                            <div class="col-sm-3">
+                                <div class="row">
+
+                                    <div class="col-sm-12">
+                                        <div class="card no-border position-relative card-dark pt-1 pb-3">
+                                            <div class="card-body">
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-text">Checklist NS Open</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p id="cmms-ck-open" class="mb-0 work-order-value-text counter">
+                                                            0</p>
+                                                    </div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-sm-12">
+                                                        <p class="mb-0 work-order-date-text">September 2024</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- second row -->
+        <div class="row">
+            <!-- 960 -->
+            <div class="col-sm-2 margin-bottom" id="CW1040">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT 1040</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                             <!-- second row content -->
+                             <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BUDGETING -->
+            <div class="col-sm-6 margin-bottom">
+                <div class="card card no-border position-relative card-info">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <div class="row">
+
+                                    <div class="col-sm-3">
+                                        <div class="row">
+                                            <div class="col-sm-12 d-flex justify-content-center">
+                                                <span class="budget-desc-text text-color-primary">SPAREPART<br class="margin-break">USAGE</span>
+                                            </div>
+                                            <div class="col-sm-12  d-flex justify-content-center margin-p2b">
+                                                <span class="budget-text text-color-primary counter" id="spare_usage">
+                                                    0%
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-3">
+                                        <div class="row">
+                                            <div class="col-sm-12 d-flex justify-content-center">
+                                                <span class="budget-desc-text text-color-primary">FACTORY<br class="margin-break">SUPPLY</span>
+                                            </div>
+                                            <div class="col-sm-12  d-flex justify-content-center margin-p2b">
+                                                <span class="budget-text text-color-primary counter"
+                                                    id="factory_suplay_percentage">
+                                                    0%
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-3">
+                                        <div class="row">
+                                            <div class="col-sm-12 d-flex justify-content-center">
+                                                <span class="budget-desc-text text-color-primary">P2B<br class="margin-break">ACTUAL</span>
+                                            </div>
+                                            <div class="col-sm-12  d-flex justify-content-center margin-p2b">
+                                                <span id="p2b_percentage"
+                                                    class="budget-text text-color-primary counter">
+                                                    0%
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-3">
+                                        <div class="row">
+                                            <div class="col-sm-12 d-flex justify-content-center">
+                                                <span class="budget-desc-text text-color-primary">OVERTIME<br class="margin-break">ACTUAL</span>
+                                            </div>
+                                            <div class="col-sm-12  d-flex justify-content-center margin-p2b">
+                                                <span class="budget-text text-color-primary counter"
+                                                    id="overtime_percentage">
+                                                    0%
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-4">
+                                <div class="row">
+                                    <div class="col-sm-12 d-flex justify-content-start">
+                                        <span class="title-budgeting text-color-primary">OVERTIME DETAILS</span>
+                                    </div>
+                                    <div class="col-sm-12 d-flex justify-content-start">
+                                        <table class="table-overtime">
+                                            <tr class="table-overtime">
+                                                <td>
+                                                    BUDGET
+                                                </td>
+                                                <td class="text-end counter" id="overtime_budget">
+                                                    0 <span class="hr-color">hr</span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    ACTUAL
+                                                </td>
+                                                <td class="text-end counter" id="overtime_actual">
+                                                    0 <span class="hr-color">hr</span>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trend -->
+            <div class="col-sm-4 margin-bottom">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="card no-border position-relative card-dark pb-1">
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- CMSS TREND -->
+                                    <div class="col-sm-12">
+                                        <span class="text-cmms text-color-primary">CMMS By Group</span>
+                                    </div>
+
+                                    <div class="col-sm-6">
+
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-12 text-trend-progress">
+                                                        STRETCHING
+                                                    </div>
+                                                    <div class="col-sm-12">
+                                                        <div class="progress custom-progress-ck-dl">
+                                                            <div id="wo_stretching_bar" class="progress-bar progress-bar-striped progress-bar-animated custom-progress-bar-red" role="progressbar"  aria-valuemin="0" aria-valuemax="100"></div>
+                                                            <span class="text-progress-ck-dl">0 %</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-12 text-trend-progress">
+                                                        SLITTER
+                                                    </div>
+                                                    <div class="col-sm-12">
+                                                        <div class="progress custom-progress-ck-dl">
+                                                            <div id="wo_slitter_bar" class="progress-bar progress-bar-striped progress-bar-animated custom-progress-bar-red" role="progressbar"  aria-valuemin="0" aria-valuemax="100"></div>
+                                                            <span class="text-progress-ck-dl">0 %</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="col-sm-6">
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-12 text-trend-progress">
+                                                        METALIZING
+                                                    </div>
+                                                    <div class="col-sm-12">
+                                                        <div class="progress custom-progress-ck-dl">
+                                                            <div id="wo_metz_bar" class="progress-bar progress-bar-striped progress-bar-animated custom-progress-bar-red" role="progressbar"  aria-valuemin="0" aria-valuemax="100"></div>
+                                                            <span class="text-progress-ck-dl">0 %</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-12 text-trend-progress">
+                                                        REGRAN
+                                                    </div>
+                                                    <div class="col-sm-12">
+                                                        <div class="progress custom-progress-ck-dl">
+                                                            <div id="wo_regran_bar" class="progress-bar progress-bar-striped progress-bar-animated custom-progress-bar-red" role="progressbar"  aria-valuemin="0" aria-valuemax="100"></div>
+                                                            <span class="text-progress-ck-dl">0 %</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- third row -->
+        <div class="row">
+            <!-- 984 -->
+            <div class="col-sm-2 margin-bottom" id="CW984">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT 984</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                             <!-- second row content -->
+                             <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-10 margin-bottom">
+                <div class="row">
+
+                    <!-- ANIMATION -->
+                    <div id="notif-1" class="col-sm-3">
+                        <div class="card no-border position-relative card-animation">
+                            <div class="card-body no-border position-relative">
+
+                                <div class="row">
+                                    <div class="col-sm-12 d-flex justify-content-center">
+                                        <span class="title-animation">-</span>
+                                    </div>
+                                    <div class="col-sm-12 d-flex justify-content-left">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <span class="machine-advertisement"></span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-label-advertisement">
+                                                        <span class="label-advertisement">Length</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-advertisement">
+                                                        <span class="value-advertisement">-</span>
+                                                        <span class="unit-advertisement">m</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="col-sm-12">
+                                                    <div class="row">
+                                                        <div class="col-sm-8  d-flex justify-content-end text-end">
+                                                            <div class="row">
+                                                                <div class="col-sm-12">
+                                                                    <span
+                                                                        class="label-actual-speed-advertisement">-</span>
+                                                                </div>
+                                                                <div
+                                                                    class="col-sm-12 speed-margin-advertisement label-standar-speed-advertisement-margin ">
+                                                                    <span
+                                                                        class="label-standar-speed-advertisement">-</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                            <span class="unit-speed-advertisement">mpm</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="row margin-advertisement-wo-row">
+                                                <div class="col-sm-4 margin-advertisement-film-type">
+                                                    <span class="film-type-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-center">
+                                                    <span class="time-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-end margin-wo-advertisement">
+                                                    <span class="wo-advertisement">-</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ANIMATION -->
+                    <div id="notif-2" class="col-sm-3">
+                        <div class="card no-border position-relative card-animation">
+                            <div class="card-body no-border position-relative">
+
+                                <div class="row">
+                                    <div class="col-sm-12 d-flex justify-content-center">
+                                        <span class="title-animation">-</span>
+                                    </div>
+                                    <div class="col-sm-12 d-flex justify-content-left">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <span class="machine-advertisement"></span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-label-advertisement">
+                                                        <span class="label-advertisement">Length</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-advertisement">
+                                                        <span class="value-advertisement">-</span>
+                                                        <span class="unit-advertisement">m</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="col-sm-12">
+                                                    <div class="row">
+                                                        <div class="col-sm-8  d-flex justify-content-end text-end">
+                                                            <div class="row">
+                                                                <div class="col-sm-12">
+                                                                    <span
+                                                                        class="label-actual-speed-advertisement">-</span>
+                                                                </div>
+                                                                <div
+                                                                    class="col-sm-12 speed-margin-advertisement label-standar-speed-advertisement-margin ">
+                                                                    <span
+                                                                        class="label-standar-speed-advertisement">-</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                            <span class="unit-speed-advertisement">mpm</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="row margin-advertisement-wo-row">
+                                                <div class="col-sm-4 margin-advertisement-film-type">
+                                                    <span class="film-type-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-center">
+                                                    <span class="time-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-end margin-wo-advertisement">
+                                                    <span class="wo-advertisement">-</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ANIMATION -->
+                    <div id="notif-3" class="col-sm-3">
+                        <div class="card no-border position-relative card-animation">
+                            <div class="card-body no-border position-relative">
+
+                                <div class="row">
+                                    <div class="col-sm-12 d-flex justify-content-center">
+                                        <span class="title-animation">-</span>
+                                    </div>
+                                    <div class="col-sm-12 d-flex justify-content-left">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <span class="machine-advertisement"></span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-label-advertisement">
+                                                        <span class="label-advertisement">Length</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-advertisement">
+                                                        <span class="value-advertisement">-</span>
+                                                        <span class="unit-advertisement">m</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="col-sm-12">
+                                                    <div class="row">
+                                                        <div class="col-sm-8  d-flex justify-content-end text-end">
+                                                            <div class="row">
+                                                                <div class="col-sm-12">
+                                                                    <span
+                                                                        class="label-actual-speed-advertisement">-</span>
+                                                                </div>
+                                                                <div
+                                                                    class="col-sm-12 speed-margin-advertisement label-standar-speed-advertisement-margin ">
+                                                                    <span
+                                                                        class="label-standar-speed-advertisement">-</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                            <span class="unit-speed-advertisement">mpm</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="row margin-advertisement-wo-row">
+                                                <div class="col-sm-4 margin-advertisement-film-type">
+                                                    <span class="film-type-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-center">
+                                                    <span class="time-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-end margin-wo-advertisement">
+                                                    <span class="wo-advertisement">-</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ANIMATION -->
+                    <div id="notif-4" class="col-sm-3">
+                        <div class="card no-border position-relative card-animation">
+                            <div class="card-body no-border position-relative">
+
+                                <div class="row">
+                                    <div class="col-sm-12 d-flex justify-content-center">
+                                        <span class="title-animation">-</span>
+                                    </div>
+                                    <div class="col-sm-12 d-flex justify-content-left">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <div class="row">
+                                                    <div class="col-sm-12">
+                                                        <span class="machine-advertisement"></span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-label-advertisement">
+                                                        <span class="label-advertisement">Length</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-advertisement">
+                                                        <span class="value-advertisement">-</span>
+                                                        <span class="unit-advertisement">m</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <div class="col-sm-12">
+                                                    <div class="row">
+                                                        <div class="col-sm-8  d-flex justify-content-end text-end">
+                                                            <div class="row">
+                                                                <div class="col-sm-12">
+                                                                    <span
+                                                                        class="label-actual-speed-advertisement">-</span>
+                                                                </div>
+                                                                <div
+                                                                    class="col-sm-12 speed-margin-advertisement label-standar-speed-advertisement-margin ">
+                                                                    <span
+                                                                        class="label-standar-speed-advertisement">-</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div
+                                                            class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                            <span class="unit-speed-advertisement">mpm</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="row margin-advertisement-wo-row">
+                                                <div class="col-sm-4 margin-advertisement-film-type">
+                                                    <span class="film-type-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-center">
+                                                    <span class="time-advertisement">-</span>
+                                                </div>
+
+                                                <div class="col-sm-4 d-flex justify-content-end margin-wo-advertisement">
+                                                    <span class="wo-advertisement">-</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="overlay">
+                                    <span class="overlay-text">Under Constructions</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- fourth row -->
+        <div class="row">
+            <div class="col-sm-2 margin-bottom">
+                <div class="row">
+
+                    <!-- 1040 -->
+                    <div class="col-sm-12" id="CW960">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT 960</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                    <!-- second row content -->
+                                    <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JKAMPF-1 -->
+                    <div class="col-sm-12" id="JKAMPF1">
+                        <div class="card no-border position-relative card-success">
+                            <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- machine lable -->
+                                    <div class="col-sm-11">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <span class="machine-label text-color-primary">NPT JKAMPF-1</span>
+                                            </div>
+                                            <div class="col-sm-4">
+                                                <div class="row align-items-center margin-top">
+                                                    <div class="col">
+                                                        <span class="badge npt-comparison bg-red diff-active">0
+                                                            Hours</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                     <!-- second row content -->
+                                     <div class="class-sm-12 margin-top-second-row">
+                                        <div class="row">
+                                            <div class="col-sm-6 margin-speed">
+                                                <div class="row">
+                                                    <div class="col-sm-8">
+                                                        <div class="row text-end-speed">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-speed counter">0</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart">
+                                                                <span class="standart-speed counter">0</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-speed-npt">mpm</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-sm-6 margin-speed text-end">
+                                                <div class="row">
+                                                    <div class="col-sm-9 margin-npt">
+                                                        <div class="row">
+                                                            <div class="col-sm-12 margin-actual">
+                                                                <span class="actual-npt-new counter">-</span>
+                                                            </div>
+                                                            <div class="col-sm-12 margin-standart-speed">
+                                                                <span class="budget-npt-new counter">-</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                        <span class="unit-npt">hr</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                           
+                                        </div>
+                                    </div>
+
+                                    <!-- third row content -->
+                                    <div class="col-sm-12 margin-top-third-row">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <span class="film-type">-</span>
+                                            </div>
+                                            <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                                <span class="wo">-</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- NPT TREND -->
+            <div class="col-sm-4 margin-bottom">
+                <div class="card no-border position-relative card-info">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <div class="row pt-2">
+                                    <div class="col-sm-4">
+                                        <span class="badge badge-npt-size bg-budget-npt">&nbsp;</span>
+                                        <span class="npt-text-legend">Budget NPT</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <span class="badge badge-npt-size bg-actual-npt">&nbsp;</span>
+                                        <span class="npt-text-legend">Actual NPT</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <span class="badge badge-npt-size bg-over-npt">&nbsp;</span>
+                                        <span class="npt-text-legend">Over Budget</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 d-flex justify-content-end text-color-primary">
+                                <span class="ytd-text">Average NPT <span id="current-year">1997</span> <span class="ytd-unit">(hr)</span></span>
+                            </div>
+
+                        </div>
+
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <canvas id="npt-trend-staked" width="620" height="280"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TPM -->
+            <div class="col-sm-2 margin-bottom">
+                
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <div class="card no-border position-relative card-info d-flex justify-content-end">
+                                    <div class="card-body">
+                                        <span class="tpm-text text-color-primary">TPM Tag</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Yellow Tag -->
+                            <div class="col-sm-12">
+                                <div class="card no-border position-relative card-warning">
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text red-text">Open</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="ylw-open" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text blue-text">On Progress</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="ylw-progress" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Green Tag -->
+                            <div class="col-sm-12">
+                                <div class="card no-border position-relative card-success">
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text red-text">Open</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="grn-open" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text blue-text">On Progress</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="grn-progress" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                      
+                            <div class="col-sm-12">
+                                <div class="card no-border position-relative card-white">
+                                    <div class="card-body">
+                                        <div class="row">
+                                            <div class="col-sm-12">
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text red-text">Open</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="ylw-open" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                                <div class="row">
+                                                    <div class="col-sm-6 d-flex justify-content-start">
+                                                        <span class="tag-text blue-text">On Progress</span>
+                                                    </div>
+                                                    <div class="col-sm-6 d-flex justify-content-end">
+                                                        <span id="ylw-progress" class="tag-text tag-value counter">0 Tags</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                 
+            </div>
+
+            <div class="col-sm-4 margin-bottom">
+                <div class="card no-border position-relative card-info">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-sm-12 margin-bottom-ck-ns">
+                                <span class="text-cmms text-color-primary">Checklist NS By Group</span>
+                            </div>
+                            
+                            <div class="col-sm-6" id="left-column"></div>
+                            <div class="col-sm-6" id="right-column"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- last row -->
+        <div class="row">
+
+            <!-- JKAMPF-2 -->
+            <div class="col-sm-2 margin-bottom" id="JKAMPF2">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT JKAMPF-S3</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                             <!-- second row content -->
+                             <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METZ-1 -->
+            <div class="col-sm-2 margin-bottom" id="METZ1">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT METZ1</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                             <!-- second row content -->
+                             <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METZ-2 -->
+            <div class="col-sm-2 margin-bottom" id="METZ2">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT METZ2</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- second row content -->
+                            <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METZ-3 -->
+            <div class="col-sm-2 margin-bottom" id="METZ3">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT METZ3</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- second row content -->
+                            <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METZ-4 -->
+            <div class="col-sm-2 margin-bottom" id="METZ4">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT METZ4</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- second row content -->
+                            <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METZ-5 -->
+            <div class="col-sm-2 margin-bottom" id="METZ5">
+                <div class="card no-border position-relative card-success">
+                    <div class="position-absolute top-0 end-0 status-online status-non-active"></div>
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- machine lable -->
+                            <div class="col-sm-11">
+                                <div class="row">
+                                    <div class="col-sm-8">
+                                        <span class="machine-label text-color-primary">NPT METZ5</span>
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <div class="row align-items-center margin-top">
+                                            <div class="col">
+                                                <span class="badge npt-comparison bg-red diff-active">0 Hours</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- second row content -->
+                            <div class="class-sm-12 margin-top-second-row">
+                                <div class="row">
+                                    <div class="col-sm-6 margin-speed">
+                                        <div class="row">
+                                            <div class="col-sm-8">
+                                                <div class="row text-end-speed">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-speed counter">0</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart">
+                                                        <span class="standart-speed counter">0</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-4 d-flex justify-content-start align-items-center">
+                                                <span class="unit-speed-npt">mpm</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-sm-6 margin-speed text-end">
+                                        <div class="row">
+                                            <div class="col-sm-9 margin-npt">
+                                                <div class="row">
+                                                    <div class="col-sm-12 margin-actual">
+                                                        <span class="actual-npt-new counter">-</span>
+                                                    </div>
+                                                    <div class="col-sm-12 margin-standart-speed">
+                                                        <span class="budget-npt-new counter">-</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-3 d-flex justify-content-start align-items-center">
+                                                <span class="unit-npt">hr</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                   
+                                </div>
+                            </div>
+
+                            <!-- third row content -->
+                            <div class="col-sm-12 margin-top-third-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <span class="film-type">-</span>
+                                    </div>
+                                    <div class="col-sm-6 d-flex justify-content-end margin-wo text-end">
+                                        <span class="wo">-</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- Bootstrap JS (Optional, for JavaScript components) -->
+    <script src="../includes/bootstrap-5.0.2-dist/js/bootstrap.bundle.js"></script>
+    <!-- MQTT -->
+    <script src="../js/mqtt.min.js"></script>
+    <!--  eng-dashboard js -->
+    <script src="../imes/js/engineering-dashboard-v2.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,907 @@
+@font-face {
+    font-family: 'CalibriLight';
+    src: url('../../imes/css/font/calibri-light-regular-font/calibril.ttf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body, p, h1, h2, h3, h4, h5, h6, span {
+    font-family: 'CalibriLight', sans-serif !important;
+}
+
+.diff-active {
+    display: block;
+}
+
+.diff-not-active {
+    display: none;
+}
+
+
+body {
+    background-image: url("../../images/background-eng.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.700);
+    z-index: 1;
+}
+
+body * {
+    position: relative;
+    z-index: 2;
+}
+
+.title-header {
+    font-family: sans-serif-condensed, calibri light;
+    display: inline;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.text-color-white {
+    color: #ffffff;
+}
+
+.text-color-red {
+    color: #f40101; 
+}
+
+.text-color-orange {
+    color: #ff4000;
+}
+
+.text-color-black {
+    color: #282727;
+}
+
+.text-color-primary {
+    color: #f4f0bb;
+}
+
+.text-color-red {
+    color : #ff0000;
+}
+
+.text-color-blue {
+    color : #3c71ef
+}
+
+.datetime {
+    font-size: 1.44rem;
+    color: #ffffff; 
+    display: inline; 
+    vertical-align: middle; 
+    font-weight: 700 !important;
+}
+
+.ip_local {
+    font-size: 1.44rem;
+    color: #ffffff;
+    display: inline; 
+    vertical-align: middle; 
+    font-weight: 700 !important;
+}
+
+.card-body {
+    flex: 1 1 auto;
+    padding: 0.1rem 0.2rem;
+    padding-left: 0.5rem;
+    border: none;
+}
+
+.card {
+    margin-left: -20px;
+    padding-right: 1px;
+    margin-bottom: 3px;
+}
+
+.no-border {
+    border: none !important;
+}
+
+.status-active {
+    position: relative;
+    width: 0.6rem;
+    height: 0.6rem;
+    background-color: #66ff00;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #66ff00;
+    animation: active-animation 1s infinite alternate;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.status-non-active {
+    position: relative;
+    width: 0.6rem;
+    height: 0.6rem;
+    background-color: #ff0000;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #ff0000;
+    animation: non-active-animation 1s infinite alternate;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+@keyframes active-animation {
+    0% {
+        box-shadow: 0 0 10px #66ff00;
+        rotate: 0deg;
+        border-radius: 0%;
+    }
+
+    100% {
+        border-radius: 50%;
+        box-shadow: 0 0 30px #66ff00;
+        rotate: -180deg;
+    }
+}
+
+
+@keyframes non-active-animation {
+    0% {
+        box-shadow: 0 0 10px #f70000;
+        rotate: 0deg;
+        border-radius: 0%;
+    }
+
+    100% {
+        border-radius: 50%;
+        box-shadow: 0 0 30px #fe0101;
+        rotate: -180deg;
+    }
+}
+
+
+.margin-bottom {
+    margin-bottom: -1px !important;
+}
+
+.card-success {
+    background: linear-gradient(to bottom left, #6293418f, #01163080);
+}
+
+.card-info {
+    background: linear-gradient(to bottom left, #101725e1, #01163080);
+}
+
+.card-white {
+    background: linear-gradient(to bottom left, #a8a9aa76, #01163080);
+}
+
+.card-warning {
+    background: linear-gradient(to bottom left, #d3a0078f, #01163080);
+}
+
+.card-animation {
+    background: linear-gradient(to bottom left, #ff040400, #0777ff00);
+
+}
+
+.card-danger {
+    background: linear-gradient(to bottom left, #9F07078f, #01163080);
+}
+
+.card-debugging {
+    background-color: #4c981a;
+}
+
+.card-dark {
+    background: linear-gradient(to bottom left, #00000050, #00000050);
+}
+
+.card-transparent {
+    background: linear-gradient(to bottom left, #e5121200, #00000000);
+}
+
+.card-dark-transparent {
+    background: linear-gradient(to bottom left, #393838ba, #393838ba);
+}
+
+
+.film-type-advertisement {
+    font-size: 1.8rem;
+}
+
+.value-advertisement {
+    font-size: 2.5rem;
+}
+
+.title-animation {
+    font-size: 1.6rem;
+    margin-bottom: -3%;
+}
+
+.unit-advertisement {
+    font-size: 1.5rem;
+    color: cyan;
+    font-weight: bold;
+}
+
+.unit-speed-advertisement {
+    margin-left: -45%;
+    margin-top: -13%;
+    font-size: 1.5rem;
+    color: cyan;
+    font-weight: bold;
+}
+
+.unit-speed-npt {
+    margin-left: -130%;
+    font-size: 1.5rem;
+    color: cyan;
+    font-weight: bold; 
+}
+
+.budget-desc-text {
+    display: inline-block;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.table-overtime {
+    margin-top: 0%;
+}
+
+.margin-break {
+    display: block;
+    margin-top: 0;
+}
+
+
+.unit-npt {
+    margin-left: -115%;
+    font-size: 1.5rem;
+    color: cyan;
+    font-weight: bold; 
+}
+
+.margin-top-third-row {
+    margin-top: -4%
+}
+
+.margin-top-second-row {
+    margin-top: -3%;
+}
+
+.margin-advertisement {
+    margin-top: -7%;
+}
+
+.label-actual-speed-advertisement {
+    font-size: 2.2rem;
+}
+
+.label-standar-speed-advertisement {
+    font-size: 2.2rem;
+    color: #ed6308;
+}
+
+
+.margin-speed-advertisement {
+    margin-top: -17%;
+}
+
+.speed-margin-advertisement {
+    margin-top: -14%;
+    margin-bottom: 4%;
+}
+
+.machine-advertisement {
+    font-size: 1rem;
+}
+
+.wo-advertisement {
+    font-size: 1.8rem;
+}
+
+
+.machine-label {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.7rem;
+}
+
+.icon-npt {
+    width: 15px;
+    height: auto;
+    margin-left: -3%;
+}
+
+.icon-budget {
+    width: 30%;
+    height: auto;
+    padding-top: 5px;
+}
+
+.icon-work-order {
+    width: 100px;
+    height: auto;
+}
+
+.budget-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 3.5rem;
+    margin-top: 2%;
+}
+
+.npt-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 15px;
+    margin-left: 0%;
+    margin-top: 8px;
+}
+
+.npt-label {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 15px;
+    margin-left: 0%;
+    margin-top: 10px;
+}
+
+.npt-hour-margin {
+    margin-top: -5%;
+    margin-bottom: 0%;
+}
+
+.margin-actual {
+    margin-top: -6%;
+}
+
+.margin-standart {
+    margin-top: -30%;
+}
+
+.margin-standart-speed {
+    margin-top: -22%;
+}
+
+.npt-hour {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 4rem;
+}
+
+.npt-unit {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.8rem;
+    margin-left: 0%;
+}
+
+.film-type {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.1rem;
+}
+
+.margin-p2b {
+    margin-top: -8%;
+    padding-bottom: 9%;
+}
+
+.margin-wo {
+    margin-top: 2px;
+    margin-top: auto;
+}
+
+.wo {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.1rem;
+}
+
+.actual-speed {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.6rem;
+    margin-bottom: -10%;
+}
+
+.actual-npt-new {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.6rem;
+    margin-bottom: -10%;
+}
+
+.budget-npt-new {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.6rem;
+    color: #ed6308;
+}
+
+.margin-npt {
+    margin-left: 0%;
+}
+
+
+.actual-npt {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.6rem;
+    margin-bottom: -10%;
+}
+
+.budget-npt {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.8rem;
+    color: #ed6308;
+}
+
+.standart-speed {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.6rem;
+    color: #ed6308;
+}
+
+.unit {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1rem; 
+}
+
+
+.disconnect {
+    font-family: sans-serif-condensed, calibri light;
+    font-size:0.8rem; 
+    margin-top: 4px;
+}
+
+
+.badge.bg-red {
+    background-color: #f70000;
+    animation: disconnect-animation 1s infinite alternate;
+}
+
+.badge.bg-success-advertisement {
+    background-color: #15c215;
+    animation: disconnect-animation 1s infinite alternate;
+
+}
+
+
+.badge.bg-budget-npt{
+    background-color: rgba(89, 89, 89, 0.3);
+}
+
+.badge.bg-actual-npt{
+    background-color: rgba(255, 151, 28, 1);
+}
+
+.yellow-text {
+    color: #ff971c;
+}
+
+.red-text {
+    color: #ff1c1c;
+}
+
+.green-text {
+    color: #08fa24d8;
+}
+
+.blue-text {
+    color: #15b0e9;
+}
+
+.white-text {
+    color: rgb(249, 246, 246);
+}
+
+.badge.bg-over-npt{
+    background-color: rgba(192, 0, 0, 1);
+}
+
+.npt-text-legend {
+    font-family: sans-serif-condensed, calibri light;
+    font-size:1rem; 
+}
+
+.npt-comparison {
+    margin-top: 20%;
+    font-size:0.7rem;
+}
+
+.badge-npt-size {
+    width: 30px;
+    height: 20px;
+    margin-left: -5%;
+}
+
+@keyframes disconnect-animation {
+    0% {
+       opacity: 0;
+    }
+
+    100% {
+        opacity: 100;
+
+    }
+}
+
+
+.margin-top {
+    margin-top: -10%;
+}
+
+.work-order-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size:1rem; 
+}
+
+.work-order-value-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 2.1rem; 
+    color: #62bbc1;
+}
+
+.work-order-date-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1rem; 
+    margin-top: -5%;
+}
+
+.text-cmms {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.7rem;
+}
+
+.text-badge-budget {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 0.8rem;
+    margin-bottom: 3%;
+}
+
+.budget-desc-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.6rem;
+    text-align: center;
+    margin-top: 5%;
+}
+
+
+.no-border-header {
+    border: none !important;
+}
+
+
+.title-budgeting {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.7rem;
+}
+
+.title-budgeting-overtime {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 0.9rem;
+}
+
+.table-overtime {
+    font-family: 'Calibri Light', sans-serif, Arial, Helvetica !important ;
+    font-size: 1.5rem;
+    width: 100%;
+}
+
+.text-end {
+    text-align: right;
+}
+
+
+.text-end-speed {
+    text-align: right;
+    margin-right: 9%;
+}
+
+.custom-progress {
+    height: 13px;
+    background-color: #2a3845;
+  }
+
+.custom-progress-ck-dl {
+    height: 2rem;
+    background-color: #2a3845;
+}
+
+.custom-progress-bar-red {
+    background-color: #c11515;
+}
+
+
+.custom-progress-bar-yellow {
+    background-color: #a29d07;
+}
+
+.custom-progress-bar-green {
+    background-color: #4c981a;
+}
+
+.text-trend-progress {
+    font-family: 'Calibri Light', sans-serif, Arial, Helvetica;
+    font-size: 1.1rem;
+}
+
+.margin-bottom-ck-ns {
+    margin-bottom: 3%;
+}
+
+.text-trend-progress-cmms {
+    font-family: 'Calibri Light', sans-serif, Arial, Helvetica;
+    font-size: 1rem;
+}
+
+.margin-label-advertisement {
+    margin-top: 4%;
+}
+
+.margin-wo-advertisement {
+    margin-top: 0%;
+}
+
+.label-advertisement {
+    font-size: 1.2rem;
+}
+
+.time-advertisement {
+    font-size: 1.8rem;
+}
+
+.pst-relative {
+    position: relative;
+}
+
+
+.text-progress-cmms {
+    font-family: sans-serif-condensed, calibri light !important;
+    font-size: 0.7rem;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    z-index: 10; /* Ensure it appears on top */
+}
+
+.text-progress {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1rem;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    z-index: 10; /* Ensure it appears on top */
+}
+
+.text-progress-ck-dl {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.5rem;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    z-index: 10; /* Ensure it appears on top */
+}
+
+.margin-advertisement-wo-row {
+    margin-top: -2%;
+}
+
+#step-wo {
+    margin-left: 33px;
+}
+
+.ytd-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.5rem;
+    margin-left: -25%;
+}
+
+.tpm-text {
+    font-size: 1.7rem;
+}
+
+.ytd-unit {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1rem;
+    color: cyan;
+}
+
+.tag-text {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.8rem;
+}
+
+.tmp-text{
+    margin-bottom: 0px;
+}
+
+.tag-value {
+    margin-right: 5px;
+}
+
+.mt-checklist {
+    margin-top: 70px;
+}
+
+.card-animation {
+    background-color: #075a78c6
+}
+
+.hr-color{
+    color: cyan;
+}
+
+.layer-logo-ipol {
+    background-color: #15b1e935;
+    position: relative;
+    z-index: 2;
+    height: 157px;
+    width: 0;
+    border-radius: 300px;
+    overflow: hidden;
+    animation: splitEntrance 1s ease forwards;
+}
+
+@keyframes splitEntrance {
+    0% {
+        width: 0;
+        clip-path: inset(0 50% 0 50%);
+    }
+    100% {
+        width: 90%;
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+.logo-ipol {
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    transform: translate(-50%, -40%) scale(0);
+    z-index: 2;
+    animation: scaleInAndMove 1s ease forwards;
+    animation-delay: 1s;
+}
+
+@keyframes scaleInAndMove {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-230%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+.datetime-block {
+    display: flex;
+    align-items: center;
+}
+
+.title-jumbo {
+    font-size: 2rem;
+    font-family: sans-serif-condensed, calibri light;
+    font-weight: bold;
+    position: absolute;
+    top: 40%;
+    left: 25%;
+    z-index: 1;
+    clip-path: inset(0 100% 0 0);
+    animation: clipRevealLeft 1s ease forwards, moveToTop 1s ease forwards;
+    animation-delay: 1.8s, 2.8s;
+}
+
+@keyframes clipRevealLeft {
+    0% {
+        clip-path: inset(0 100% 0 0);
+    }
+    100% {
+        clip-path: inset(0 0 0 0);
+
+    }
+}
+
+@keyframes moveToTop {
+    0% {
+        font-size: 2rem;
+        top: 40%;
+    }
+    100% {
+        top: 10%;
+        font-size: 1.5rem;
+    }
+}
+
+
+.info-animation {
+    font-family: sans-serif-condensed, calibri light;
+    font-size: 1.0rem;
+    margin-top: 10px;
+    margin-left: 25%;
+    z-index: 3;
+    clip-path: inset(0 100% 0 0);
+    animation: clipRevealLeft 1s ease forwards;
+    animation-delay: 3.8s, 4.8s;
+}
+
+.info-animation p {
+    margin-bottom: -3px;
+}
+
+
+@keyframes clipRevealRight {
+    0% {
+        clip-path: inset(0 0 0 100%);
+    }
+    100% {
+        clip-path: inset(0 0 0 0);
+
+    }
+}
+
+.time-animation {
+    font-family: sans-serif-condensed, calibri light;
+    margin-top: -18%;
+    margin-left: 80%;
+    font-size: 2rem;
+    z-index: 3;
+    clip-path: inset(0 0 0 100%);
+    animation: clipRevealRight 1s ease forwards;
+    animation-delay: 3.8s, 4.8s;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(128, 128, 128, 0.9); /* Gray with transparency */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3; /* Make sure it sits above other content */
+    /* margin-left: -1.3%; */
+}
+
+.overlay-text {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 2px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    opacity: 0;
+    transform: scale(0.8);
+    animation: fadeInOut 4s ease-in-out infinite; /* Animation */
+}
+
+/* Keyframes for fading in and out */
+@keyframes fadeInOut {
+    0%, 100% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    20%, 80% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
